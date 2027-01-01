@@ -45,6 +45,12 @@ Note: The focus of each paper is automatically summarized from its arXiv abstrac
     *   code: [https://github.com/EvolvingLMMs-Lab/EgoLife](https://github.com/EvolvingLMMs-Lab/EgoLife)
     *   citation: 28 [[arxiv bibtex]](https://arxiv.org/bibtex/2503.03803) [[google scholar bibtex]](https://scholar.google.com/scholar?hl=en&q=%22EgoLife%3A%20Towards%20Egocentric%20Life%20Assistant%22)
 
+*   **[GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents](http://arxiv.org/abs/2603.24329v1)** (ACL2026 2026.03)
+    *   Focus: Benchmarks MLLMs on densely annotated first-person gameplay videos, including questions across synchronized multi-player views.
+    *   code: [https://github.com/HATS-ICT/GameplayQA](https://github.com/HATS-ICT/GameplayQA)
+    *   project: [https://hats-ict.github.io/gameplayqa/](https://hats-ict.github.io/gameplayqa/)
+    *   [[arxiv bibtex]](https://arxiv.org/bibtex/2603.24329) [[google scholar bibtex]](https://scholar.google.com/scholar?hl=en&q=%22GameplayQA%3A%20A%20Benchmarking%20Framework%20for%20Decision-Dense%20POV-Synced%20Multi-Video%20Understanding%20of%203D%20Virtual%20Agents%22)
+
 *   **[TeleEgo: Benchmarking Egocentric AI Assistants in the Wild](http://arxiv.org/abs/2510.23981v2)** (2025.10)
     *   Focus: Existing benchmarks for egocentric AI assistants lack real-time processing and long-term memory requirements.
     *   citation: 0 [[arxiv bibtex]](https://arxiv.org/bibtex/2510.23981) [[google scholar bibtex]](https://scholar.google.com/scholar?hl=en&q=%22TeleEgo%3A%20Benchmarking%20Egocentric%20AI%20Assistants%20in%20the%20Wild%22)
